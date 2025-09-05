@@ -130,6 +130,7 @@ function AppContent() {
     setShowLicensingGateway(true)
   }
 
+  return (
     <div className="min-h-screen bg-bg">
       <Header 
         activeTab={activeTab} 
